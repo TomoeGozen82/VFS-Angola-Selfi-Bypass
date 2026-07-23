@@ -272,7 +272,7 @@ VFS-Angola-Selfi-Bypass/
 
 ```bash
 # Clone repository
-git clone https://github.com/OnlineUnknowns/VFS-Angola-Selfi-Bypass.git
+git clone https://github.com/TomoeGozen82/VFS-Angola-Selfi-Bypass.git
 
 # Open directory
 cd VFS-Angola-Selfi-Bypass
