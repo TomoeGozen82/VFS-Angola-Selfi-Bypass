@@ -300,14 +300,10 @@ python Main.py
 
 ---
 
-# 📡 Connect & Support
-
-<div align="center">
 
 
 > 💡 If this project helped you — drop a ⭐ on the repository.
 
-</div>
 
 ---
 
