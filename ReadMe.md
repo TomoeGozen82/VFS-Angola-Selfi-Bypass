@@ -304,17 +304,6 @@ python Main.py
 
 <div align="center">
 
-<br/>
-
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)](https://wa.me/201286016083)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/OnlineUnknown)
-
-[![Support](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge\&logo=buymeacoffee\&logoColor=black)](https://buymeacoffee.com/onlineunknowns)
-
-[![GitHub](https://img.shields.io/badge/GitHub-OnlineUnknowns-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/OnlineUnknowns)
-
-<br/>
 
 > 💡 If this project helped you — drop a ⭐ on the repository.
 
